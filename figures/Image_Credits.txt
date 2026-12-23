@@ -1,0 +1,9 @@
+Figure 1: François-Thomas Germain, La Machine d’Argent, 1754. The J. Paul Getty Museum, accession 2005.43. Digital image courtesy of the Getty Open Content Program (CC0), via Wikimedia Commons.
+https://commons.wikimedia.org/wiki/File:La_Machine_d%27Argent_or_Centerpiece_for_a_Table_(surtout_de_table),_by_Fran%C3%A7ois-Thomas_Germain_(Getty_103QTE).jpg
+Catalog: https://www.getty.edu/publications/french-silver/catalogue/8/
+
+Figure 2: Original diagram of the published creation date and ownership interval. Conceptual illustration, not a search against the Getty collection.
+
+Figure 3: Original diagram of the synthetic regression test and expected outcomes. PR: https://github.com/archesproject/arches/pull/13287
+
+Diagram color: Arches Red #C00000, black, white and neutral tints. Source: https://www.archesproject.org/arches-branding-guidelines/
